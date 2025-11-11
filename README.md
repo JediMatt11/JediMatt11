@@ -1,5 +1,14 @@
-## Hi there 👋
+## Welcome to my GitHub landing page! 👋
+- My name is Matt, and I am an aspiring software engineer.
+- I make video games in my free time. Here is the link to the games I have posted - https://jedimatt.itch.io
+- I am a senior undergraduate student studying Business Management and Computer Information Systems
+- Below I have listed my public repositories
 
+  ## School related repositories
+  - https://github.com/JediMatt11/Full-Stack-College-Grading-Application
+  - https://github.com/JediMatt11/Design2Homework1
+  - https://github.com/JediMatt11/Design2File-I_O
+  - https://github.com/JediMatt11/Design2StreamsHomework
 <!--
 **JediMatt11/JediMatt11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
