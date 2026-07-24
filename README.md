@@ -4,16 +4,16 @@
 - I am a senior undergraduate student studying Business Management and Computer Information Systems
 - Below I have listed my public repositories
 
-  ## School related repositories
-    ## Full Stack Applications
-    - https://github.com/JediMatt11/Full-Stack-College-Grading-Application
-    - https://github.com/JediMatt11/SyllyScheduler
+## School related repositories
+## Full Stack Applications
+- https://github.com/JediMatt11/Full-Stack-College-Grading-Application
+- https://github.com/JediMatt11/SyllyScheduler
 
-    ## Game/Game Engine Project
-    - https://github.com/JediMatt11/2D-Game-Engine-Group-Project-Java
-    - https://github.com/JediMatt11/Ninja-Game-Group-Project
+## Game/Game Engine Project
+- https://github.com/JediMatt11/2D-Game-Engine-Group-Project-Java
+- https://github.com/JediMatt11/Ninja-Game-Group-Project
 
-    ## General Assignments
-    - https://github.com/JediMatt11/Design2Homework1
-    - https://github.com/JediMatt11/Design2File-I_O
-    - https://github.com/JediMatt11/Design2StreamsHomework
+## General Assignments
+- https://github.com/JediMatt11/Design2Homework1
+- https://github.com/JediMatt11/Design2File-I_O
+- https://github.com/JediMatt11/Design2StreamsHomework
