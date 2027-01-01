@@ -18,4 +18,4 @@
 - https://github.com/JediMatt11/Design2File-I_O
 - https://github.com/JediMatt11/Design2StreamsHomework
 
-- I make video games as well. [Here](https://jedimatt.itch.io) are the games I have posted
+I make video games as well. [Here](https://jedimatt.itch.io) are the games I have posted
