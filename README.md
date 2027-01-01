@@ -1,10 +1,7 @@
-## Welcome to my GitHub landing page! 👋
-- My name is Matt, and I am an aspiring software engineer.
-- I make video games in my free time. Here is the link to the games I have posted - https://jedimatt.itch.io
-- I am a senior undergraduate student studying Business Management and Computer Information Systems
+## Welcome to my GitHub landing page! I'm Matt. 👋
+- I am a recent Computer Information Systems and Business Management graduate
 - Below I have listed my public repositories
 
-## School Related Repositories
 ## Full Stack Applications
 - https://github.com/JediMatt11/Full-Stack-College-Grading-Application
 - https://github.com/JediMatt11/SyllyScheduler
@@ -16,7 +13,9 @@
 ## Games Made Using Unity Engine
 - https://github.com/JediMatt11/App-Dev-Project-Game
 
-## General Assignments
+## Course-Related Assignments
 - https://github.com/JediMatt11/Design2Homework1
 - https://github.com/JediMatt11/Design2File-I_O
 - https://github.com/JediMatt11/Design2StreamsHomework
+
+- I make video games as well. [Here](https://jedimatt.itch.io) are the games I have posted
